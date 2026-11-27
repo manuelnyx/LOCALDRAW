@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer Dark Charcoal Hexagon -->
+  <polygon
+    points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5"
+    fill="#23272F"
+  />
+  <!-- Inner Crisp White Hexagon -->
+  <polygon
+    points="50,12.5 82.5,31.2 82.5,68.8 50,87.5 17.5,68.8 17.5,31.2"
+    fill="#FFFFFF"
+  />
+  <!-- Geometric 'L' -->
+  <path
+    d="M31 28 H39.5 V62.5 H51 V71 H31 V28 Z"
+    fill="#23272F"
+  />
+  <!-- Geometric 'D' nested with stencil gap -->
+  <path
+    d="M43 28 H54.5 C67.5 28 76.5 37 76.5 49.5 C76.5 62 67.5 71 54.5 71 H54 V62.5 H54.5 C62.5 62.5 68 57.2 68 49.5 C68 41.8 62.5 36.5 54.5 36.5 H51 V59 H43 V28 Z"
+    fill="#23272F"
+  />
+  <!-- Orange Node Connector Line (with white separator across D arc) -->
+  <path
+    d="M56 52.5 L76.5 36.5"
+    stroke="#FFFFFF"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+  <!-- Left Tapered Arc to Center Node -->
+  <path
+    d="M44 47.5 Q50 51.5 56 52.5 L76.5 36.5"
+    stroke="#E05330"
+    stroke-width="3.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Center Node inside D -->
+  <circle cx="56" cy="52.5" r="5" fill="#E05330" />
+  <!-- Outer Top-Right Node -->
+  <circle cx="76.5" cy="36.5" r="4.8" fill="#E05330" stroke="#FFFFFF" stroke-width="1.2" />
+</svg>
